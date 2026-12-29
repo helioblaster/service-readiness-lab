@@ -1,0 +1,9 @@
+[
+  {"service":"api","at_ms":0,"probes":[{"status":503,"latency_ms":10},{"status":200,"latency_ms":15}]},
+  {"service":"api","at_ms":50,"probes":[{"status":503,"latency_ms":8},{"status":503,"latency_ms":9}]},
+  {"service":"db","at_ms":60,"probes":[{"status":200,"latency_ms":5}]},
+  {"service":"api","at_ms":100,"probes":[{"status":503,"latency_ms":10}]},
+  {"service":"api","at_ms":120,"probes":[{"status":200,"latency_ms":10}]},
+  {"service":"api","at_ms":210,"probes":[{"status":200,"latency_ms":8}]},
+  {"service":"api","at_ms":240,"probes":[{"status":200,"latency_ms":5}]}
+]
